@@ -1,5 +1,3 @@
-## Careers
-
 If you like agile, dynamic environments in which you can develop yourself professionally and personally and are interested in working with happy, enthusiastic clients from global multinationals and early start-ups, then you are going to love TELANTO!
 
 ### About Telanto
